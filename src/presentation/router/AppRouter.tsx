@@ -10,7 +10,7 @@ export default function AppRouter() {
         <Route path="/login" element={<PlaceholderPage title="Login de Usuario" />} />
         
         {/* Dashboard Principal */}
-        <Route path="/" element={<PlaceholderPage title="Dashboard — Métricas de Inventario" />} />
+        <Route path="/" element={<PlaceholderPage title="Inventario Zurita" />} />
 
         {/* Inventario — Catálogo Base */}
         <Route path="/inventory/products" element={<PlaceholderPage title="Inventario — Productos" />} />
